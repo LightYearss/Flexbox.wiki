@@ -12,3 +12,10 @@ display:inline-flex;
 }`
 
 #2. 概念
+* 采用Flex布局的元素称为"Flex容器"
+* 容器的子元素会自动成为容器成员，称为"Flex项目"
+* 默认存在两根轴：水平的主轴（main axis）和垂直的交叉轴（cross axis）
+* 主轴开始位置叫做main start，结束位置叫做main end
+* 交叉轴的开始位置叫做cross start,结束位置叫做cross end
+
+![](https://github.com/LightYearss/Flexbox/blob/master/flexbox.png)
