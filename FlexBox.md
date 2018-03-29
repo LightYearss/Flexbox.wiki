@@ -10,3 +10,5 @@ display:flex;
 `.box{
 display:inline-flex;
 }`
+
+#2. 概念
