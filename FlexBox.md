@@ -19,3 +19,19 @@ display:inline-flex;
 * 交叉轴的开始位置叫做cross start，结束位置叫做cross end
 
 ![](http://www.runoob.com/wp-content/uploads/2015/07/3791e575c48b3698be6a94ae1dbff79d.png)
+
+# 3. flex属性
+**1. flex-direction 决定主轴的方向**
+
+`flex-direction: row | row-reverse | column | column-reverse;`
+ * row(默认值): 主轴为水平方向，起点在左端。
+ * row-reverse: 主轴为水平方向，起点在右端。
+ * column: 主轴为垂直方向，起点在上沿。
+ * column-reverse: 主轴为垂直方向，起点在下沿。 
+
+**2. flex-wrap 若一条轴线排不下，如何换行**
+
+`flex-wrap: nowrap | wrap | wrap-reverse;`
+ * nowrap(默认值): 不换行。
+ * wrap: 换行，第一行在上方。
+ * wrap-reverse: 换行，第一行在下方。
