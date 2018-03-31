@@ -20,7 +20,7 @@ display:inline-flex;
 
 ![](http://www.runoob.com/wp-content/uploads/2015/07/3791e575c48b3698be6a94ae1dbff79d.png)
 
-# 3. flex属性
+# 3. 容器属性
 **1. flex-direction 决定主轴的方向**
 
 `flex-direction: row | row-reverse | column | column-reverse;`
@@ -68,3 +68,22 @@ display:inline-flex;
 * space-between：与交叉轴两端对齐，轴线之间的间隔平均分布。
 * space-around：每根轴线两侧的间隔都相等。
 * stretch（默认值）：轴线占满整个交叉轴。
+
+# 4. 项目属性
+
+**1. order 属性定义项目的排列顺序。数字越小排列越靠前。**
+`order:<integer>;`
+
+**2. flex-grow 属性定义项目的放大比例。**
+`flex-grow:<number>;/* 默认为0 */`
+
+**3. flex-shrink 属性定义项目的缩小比例。**
+`flex-shrink:<number>;/* 默认为1 */`
+
+**4. flex-basis 属性定义了在分配多余空间之前，项目占据的主轴空间。**
+`flex-basis: <length> | auto; /* 默认为auto */`
+
+**5. flex 为flex-grow,flex-shrink和flex-basis的简写，默认值为0 1 auto.**
+`flex: none | [ <'flex-grow'> <'flex-shrink'> || <'flex-basis'> ]`
+
+注意：auto = (1 1 auto)  none = (0 0 auto)。
