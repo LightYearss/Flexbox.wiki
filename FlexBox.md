@@ -35,3 +35,16 @@ display:inline-flex;
  * nowrap(默认值): 不换行。
  * wrap: 换行，第一行在上方。
  * wrap-reverse: 换行，第一行在下方。
+
+**3. flex-flow flex-direction属性和flex-wrap属性的简写形式**
+
+`flex-flow: <flex-direction> || <flex-wrap>;`
+
+**4. flex-flow 属性定义了项目在主轴上的对齐方式**
+
+`flex-flow: justify-content: flex-start | flex-end | center | space-between | space-around;`
+* flex-start（默认值）：左对齐
+* flex-end：右对齐
+* center： 居中
+* space-between：两端对齐，项目之间的间隔都相等。
+* space-around：每个项目两侧的间隔相等。
