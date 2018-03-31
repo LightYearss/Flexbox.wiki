@@ -76,6 +76,7 @@ display:inline-flex;
 `order:<integer>;`
 
 **2. flex-grow 属性定义项目的放大比例。**
+
 `flex-grow:<number>;/* 默认为0 */`
 
 **3. flex-shrink 属性定义项目的缩小比例。**
