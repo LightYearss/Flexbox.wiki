@@ -72,18 +72,28 @@ display:inline-flex;
 # 4. 项目属性
 
 **1. order 属性定义项目的排列顺序。数字越小排列越靠前。**
+
 `order:<integer>;`
 
 **2. flex-grow 属性定义项目的放大比例。**
 `flex-grow:<number>;/* 默认为0 */`
 
 **3. flex-shrink 属性定义项目的缩小比例。**
+
 `flex-shrink:<number>;/* 默认为1 */`
 
 **4. flex-basis 属性定义了在分配多余空间之前，项目占据的主轴空间。**
+
 `flex-basis: <length> | auto; /* 默认为auto */`
 
-**5. flex 为flex-grow,flex-shrink和flex-basis的简写，默认值为0 1 auto.**
+**5. flex 属性为flex-grow,flex-shrink和flex-basis的简写，默认值为0 1 auto.**
+
 `flex: none | [ <'flex-grow'> <'flex-shrink'> || <'flex-basis'> ]`
 
 注意：auto = (1 1 auto)  none = (0 0 auto)。
+
+**6. align-self 属性允许单个项目有与其他项目不一样的对齐方式，**
+
+`align-self: auto | flex-start | flex-end | center | baseline | stretch;`
+
+align-self的默认值为auto，表示继承父元素的align-items属性，如果没有父元素，则等同于stretch。
